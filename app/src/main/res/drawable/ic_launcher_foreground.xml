@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Subtle drop shadow on clipboard plate -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M37,31h34a4,4 0 0 1 4,4v36a4,4 0 0 1 -4,4h-34a4,4 0 0 1 -4,-4v-36a4,4 0 0 1 4,-4z" />
+
+    <!-- Clipboard Main Slate (Light Silver-Blue) -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M36,29h34a3,3 0 0 1 3,3v36a3,3 0 0 1 -3,3h-34a3,3 0 0 1 -3,-3v-36a3,3 0 0 1 3,-3z" />
+
+    <!-- Clipboard Metal Binder Clip (Deep Slate Blue) -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M44,25h18a2,2 0 0 1 2,2v5H42v-5a2,2 0 0 1 2,-2z" />
+
+    <!-- Clipboard Binder clip accent latch (Silver) -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M49,22h8a1,1 0 0 1 1,1v2H48v-2a1,1 0 0 1 1,-1z" />
+
+    <!-- Checklist Mock line 1 -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M40,38h7v2h-7z" />
+
+    <!-- Checklist Mock line 2 -->
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M40,43h10v2h-10z" />
+
+    <!-- Red-Orange Map Location Pin (Visual Anchor) -->
+    <path
+        android:fillColor="#E11D48"
+        android:pathData="M54,39c-6.1,0 -11,4.9 -11,11c0,8.3 11,17 11,17s11,-8.7 11,-17c0,-6.1 -4.9,-11 -11,-11zM54,54.5c-2.5,0 -4.5,-2 -4.5,-4.5c0,-2.5 2.5,-4.5 4.5,-4.5s4.5,2 4.5,4.5c0,2.5 -2,4.5 -4.5,4.5z" />
+</vector>

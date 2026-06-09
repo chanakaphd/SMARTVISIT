@@ -1,0 +1,6 @@
+{
+  "name": "Field Visit Log",
+  "description": "Secure mobile logging tool for field/marketing officers to record client visits, automate location tagging, and generate pre-filled report emails.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
